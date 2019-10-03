@@ -1,0 +1,5 @@
+# **Role-Based Access Control (RBAC) Quickie**
+_**What is an RBAC?**_ It is the idea of assigning system access to users based on their role within an organization. The proper implementation of RBAC has many benefits including ease of use (assignment of access rights becomes systematic and repeatable), and it's easier to audit user rights and correct any issues identified, which makes the ongoing management of access rights much easier and more secure.
+## **RBAC Variations**
+* **Access Control Lists (ACL)** — A means of defining access rights by a given user or user group, to a specific object, such as a document.
+* **Attribute-Based Access Control (ABAC)** — Sometimes known as policy-based access control, can use a variety of attributes, including user department, time of day, location of access, type of access required, etc. to determine whether a user’s access request should be granted.
